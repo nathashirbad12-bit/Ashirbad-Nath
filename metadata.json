@@ -1,0 +1,6 @@
+{
+  "name": "Habit Tracker",
+  "description": "A beautiful, modern Habit Tracker and Self-Improvement mobile app with a Daily Reflection Journal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
